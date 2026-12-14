@@ -45,6 +45,7 @@
 	    portalCost: 10_000_000,
 	    rampCost: 4_000_000,
 	    maxOverpassSpan: 50,
+		invisible: 'train',
 		});
 		window.SubwayBuilderAPI.trains.modifyTrainType('light-metro', {
 		name: 'MF Track',
@@ -85,6 +86,7 @@
 		portalCost: 10_000_000,
 		rampCost: 4_000_000,
 		maxOverpassSpan: 50,
+		invisible: 'train',
 		});
 		/// MÉTRO PNEU
 	window.SubwayBuilderAPI.trains.registerTrainType({
@@ -133,6 +135,7 @@
 		portalCost: 10_000_000,
 		rampCost: 4_000_000,
 		maxOverpassSpan: 50,
+		invisible: 'track',
 	});
 	window.SubwayBuilderAPI.trains.registerTrainType({
 		id: 'mp14',
@@ -180,6 +183,7 @@
 		portalCost: 10_000_000,
 		rampCost: 4_000_000,
 		maxOverpassSpan: 50,
+		invisible: 'track',
 	});
 	// METRO FER
 	window.SubwayBuilderAPI.trains.registerTrainType({
@@ -229,6 +233,7 @@
 		rampCost: 4_000_000,
 		allowGradeCrossing: false,
 		maxOverpassSpan: 50,
+		invisible: 'track',
 	});
 	window.SubwayBuilderAPI.trains.registerTrainType({
 		id: 'mf01',
@@ -277,6 +282,7 @@
 		rampCost: 4_000_000,
 		allowGradeCrossing: false,
 		maxOverpassSpan: 50,
+		invisible: 'track',
 	});
 	window.SubwayBuilderAPI.trains.registerTrainType({
 		id: 'mf19',
@@ -324,6 +330,7 @@
 		portalCost: 10_000_000,
 		rampCost: 4_000_000,
 		maxOverpassSpan: 50,
+		invisible: 'track',
 	});
 	/// GPE MÉTRO
 	window.SubwayBuilderAPI.trains.registerTrainType({
@@ -411,6 +418,7 @@
 		major: 14,
 		medium: 20,
 		minor: 26,
+		invisible: 'train',
 		},
 	});
 	window.SubwayBuilderAPI.trains.modifyTrainType('commuter-rail-diesel', {
@@ -449,6 +457,7 @@
 		major: 14,
 		medium: 20,
 		minor: 26,
+		invisible: 'train',
 		},
 	});
 	/// RER A
@@ -550,7 +559,7 @@
 			stationMaintenanceCostPerYear: 160_000,
 			tphLimit: 32,
 		},
-		compatibleTrackTypes: ['mi84', 'commuter-rail', 'commuter-rail-diesel'],
+		compatibleTrackTypes: ['mi20', 'commuter-rail', 'commuter-rail-diesel'],
 		appearance: {color: '#3C91DC', roofStyle: 'boxy', bodyColor: '#AEB0AD', catenary: true},
 		portalCost: 15_000_000,
 		rampCost: 5_000_000,
@@ -563,6 +572,7 @@
 		major: 14,
 		medium: 20,
 		minor: 26,
+		invisible: 'track',
 		},
 	});
 	window.SubwayBuilderAPI.trains.registerTrainType({
@@ -606,7 +616,7 @@
 			stationMaintenanceCostPerYear: 160_000,
 			tphLimit: 32,
 		},
-		compatibleTrackTypes: ['mi84', 'commuter-rail', 'commuter-rail-diesel'],
+		compatibleTrackTypes: ['mi20', 'commuter-rail', 'commuter-rail-diesel'],
 		appearance: {color: '#3C91DC', roofStyle: 'rounded', bodyColor: '#D0D2D0', couplerWidthMultiplier: 2, catenary: true},
 		portalCost: 15_000_000,
 		rampCost: 5_000_000,
@@ -676,6 +686,7 @@
 		major: 14,
 		medium: 20,
 		minor: 26,
+		invisible: 'track',
 		},
 	});
 	window.SubwayBuilderAPI.trains.registerTrainType({
@@ -732,6 +743,7 @@
 		major: 14,
 		medium: 20,
 		minor: 26,
+		invisible: 'track',
 		},
 	});
 	window.SubwayBuilderAPI.trains.registerTrainType({
@@ -788,6 +800,7 @@
 		major: 14,
 		medium: 20,
 		minor: 26,
+		invisible: 'track',
 		},
 	});
 	window.SubwayBuilderAPI.trains.registerTrainType({
@@ -844,6 +857,7 @@
 		major: 14,
 		medium: 20,
 		minor: 26,
+		invisible: 'track',
 		},
 	});
 	// LIGHT RAIL
